@@ -1,0 +1,7 @@
+/.runtime/
+/.venv/
+__pycache__/
+*.py[cod]
+/reels/revision/
+.env
+.env.*

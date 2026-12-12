@@ -1,0 +1,8 @@
+*.py text eol=lf
+*.md text eol=lf
+*.ffconcat text eol=lf
+*.html -text -diff
+*.mp4 binary
+*.wav binary
+*.png binary
+*.jpg binary
