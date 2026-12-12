@@ -1,6 +1,6 @@
 # The Last Page — Astra 6.3
 
-Made by [@athrix_codes](https://x.com/@athrix_codes) · Prompt by [@chetaslua](https://x.com/chetaslua)
+Made by [@athrix_codes](https://x.com/@athrix_codes) · Prompt by [@chetaslua](https://x.com/chetaslua) · Made with CapyAI
 
 A small fox wakes a sleeping library. A 60-second animated short, rendered at 2048 × 1152, 24 fps, with original stereo sound.
 
